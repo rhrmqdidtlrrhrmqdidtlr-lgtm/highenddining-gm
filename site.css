@@ -1,4 +1,4 @@
-@font-face{font-family:"Pretendard";src:url(fonts/pretendard.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Pretendard";src:url(fonts/pretendard.woff2?v=47c1c086) format("woff2");font-weight:100 900;font-display:swap}
 :root{--ink:#282321;--soft:#5d5753;--mute:#8a847f;--line:#d3cec6;--line2:#e9e4dc;--orange:#de4900;--orange-ui:#f2620f;--icon:#f0631a;--cream:#fcf8f1;--white:#fff;--wrap:1300px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
