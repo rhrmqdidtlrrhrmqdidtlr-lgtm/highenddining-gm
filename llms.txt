@@ -5,14 +5,14 @@
 ## 매장 정보
 
 - 이름: 고급양식 광명역점
-- 주소: 경기 광명시 양지로 19 B동 1층 132호
-- 위치: 광명역 인근, 양지로 19
+- 주소: 경기 광명시 양지로 19 B동 1층 132호 (AK플라자)
+- 위치: AK플라자 B동 1층, 광명역에서 걸어서 약 7분
 - 영업시간: 매일 11:00 – 21:00 (브레이크 타임 15:00 – 17:00)
 - 전화: 0507-1311-9677
 - 이용: 매장 식사, 배달, 태블릿 주문
 - 참고: 주차 등록은 매장에 요청해 주세요.
 - 메뉴: 파스타 20종(오일 5, 토마토 6, 크림·로제 9), 뇨끼·리조또·필라프, 오븐 요리·스테이크 (메뉴판 기준)
-- 가격: 자리의 태블릿 메뉴에서 확인 (문정본점 가격과 다를 수 있음)
+- 가격: 알리오 올리오 10,900원부터 채끝등심 스테이크와 구운야채 27,800원까지 (전체 가격은 전체 메뉴 페이지)
 - 주문: 자리마다 놓인 태블릿으로 주문
 - 월간 고급양식: 2월 공개 예정
 
@@ -23,16 +23,21 @@
 - [블로그](https://highenddininggm.co.kr/blog/)
 - [광명역 점심 고급양식 광명역점 | 11:00 오픈, 15:00 전까지 점심 영업](https://highenddininggm.co.kr/blog/gwangmyeong-lunch/)
 - [광명역 파스타 고급양식 광명역점 | 파스타 20종 한눈에 (오일·토마토·크림·로제)](https://highenddininggm.co.kr/blog/gwangmyeong-pasta/)
-- [광명역 맛집 고급양식 광명역점 | 영업시간·브레이크 타임·태블릿 주문 (2026년 12월 기준)](https://highenddininggm.co.kr/blog/gwangmyeong-station-restaurant/)
+- [광명역 맛집 고급양식 광명역점 | 메뉴 33가지·가격·영업시간 (2026년 12월 기준)](https://highenddininggm.co.kr/blog/gwangmyeong-station-restaurant/)
 - [광명역 스테이크 맛집 고급양식 광명역점 | 채끝등심 200g 스테이크·찹스테이크 2종](https://highenddininggm.co.kr/blog/gwangmyeong-steak/)
 - [광명역 저녁 맛집 고급양식 광명역점 | 17:00~21:00 저녁 영업, 주차 등록·태블릿 주문](https://highenddininggm.co.kr/blog/gwangmyeong-dinner/)
 - [광명역 혼밥 맛집 고급양식 광명역점 | 바 좌석 2곳, 자리에서 태블릿 주문](https://highenddininggm.co.kr/blog/gwangmyeong-solo/)
 - [광명역 리조또·뇨끼 맛집 고급양식 광명역점 | 리조또 3종·뇨끼 2종·필라프 2종](https://highenddininggm.co.kr/blog/gwangmyeong-risotto/)
 - [광명역 매콤한 파스타 고급양식 광명역점 | 해장 파스타 포함 매콤 메뉴 7가지](https://highenddininggm.co.kr/blog/gwangmyeong-spicy-pasta/)
+- [광명 AK플라자 맛집 고급양식 광명역점 | B동 1층 양식, 광명역 도보 7분](https://highenddininggm.co.kr/blog/gwangmyeong-ak-plaza/)
+- [광명역 크림파스타 고급양식 광명역점 | 크림·로제 파스타 9종 가격 (11,900원~)](https://highenddininggm.co.kr/blog/gwangmyeong-cream-pasta/)
+- [광명역 알리오올리오·오일 파스타 고급양식 광명역점 | 5종 가격 (10,900원~)](https://highenddininggm.co.kr/blog/gwangmyeong-oil-pasta/)
+- [광명역 토마토파스타 고급양식 광명역점 | 토마토 파스타 6종 가격 (11,900원~)](https://highenddininggm.co.kr/blog/gwangmyeong-tomato-pasta/)
+- [광명역 가성비 맛집 고급양식 광명역점 | 12,800원 이하 메뉴 10가지](https://highenddininggm.co.kr/blog/gwangmyeong-budget/)
 
 ## 관련 사이트
 
 - [고급양식 문정본점](https://highenddiningmj.co.kr/)
 - [고급양식 브랜드·가맹 안내](https://highenddining.co.kr/)
 
-기준일: 2026년 12월 18일
+기준일: 2026년 12월 21일
